@@ -4,7 +4,7 @@ Real-time map for L2J server admins. Shows online players on the world map.
 
 Author: Davidrofl
 
-![Preview](preview.png)
+![Preview](preview.jpg)
 
 ## Requirements
 
