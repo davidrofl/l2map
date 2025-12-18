@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="L2 Live Map - Real-time player tracking for Lineage 2 servers">
+    <title>L2 Live Map</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="app">
+        <aside class="sidebar">
+            <div class="header">
+                <h1>L2 Live Map</h1>
+                <div class="status">
+                    <span class="status-dot" id="statusDot"></span>
+                    <span id="statusText">Connecting...</span>
+                </div>
+            </div>
+
+            <div class="stats">
+                <div class="stat">
+                    <div class="stat-value" id="onlineCount">0</div>
+                    <div class="stat-label">Online</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value" id="updateTime">-</div>
+                    <div class="stat-label">Last Update</div>
+                </div>
+            </div>
+
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Search player...">
+            </div>
+
+            <div class="player-list-header">
+                <span>Players</span>
+                <span class="player-count" id="playerCount">0</span>
+            </div>
+            <div class="player-list" id="playerList"></div>
+        </aside>
+
+        <main class="map-container" id="mapContainer">
+            <canvas id="mapCanvas"></canvas>
+            <div class="map-info" id="mapInfo">Loading...</div>
+            <div class="map-controls">
+                <button onclick="zoomIn()" title="Zoom In">+</button>
+                <button onclick="zoomOut()" title="Zoom Out">−</button>
+                <button onclick="resetView()" title="Reset View">⌖</button>
+            </div>
+        </main>
+    </div>
+
+    <script src="/js/app.js"></script>
+</body>
+</html>
